@@ -1,0 +1,21 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Reproducible research with sensitive and restricted data
+message: >-
+  Presented at FDI Ausschuss Germany 23 April 2026
+type: presentation
+authors:
+  - given-names: Lars
+    family-names: Vilhuber
+    email: lars.vilhuber@cornell.edu
+    affiliation: Cornell University
+    orcid: 'https://orcid.org/0000-0001-5733-8932'
+repository-code: >-
+  https://github.com/larsvilhuber/presentation-fdi-germany-2026/
+abstract: >-
+  Presentation on reproducibility practices with sensitive and restricted data, covering how reproduction checks work in practice, journal requirements, and how these requirements can be met when working with access-restricted data. Includes practical insights for Research Data Centers (FDZ) on emerging standards and establishing processes.
+license: CC-BY-NC-4.0
+date-released: '2026-04-23'
