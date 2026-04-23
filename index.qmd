@@ -65,8 +65,6 @@ WEBSITE_SHORT <- paste0(GITHUB_REPOSITORY_PARTS[1], ".github.io/", GITHUB_REPOSI
 ```
 
 
-```{r, child=c(here::here('90-outsourced.md'))}
-```
 
 
 # Fragen? {background-image="images/lake-autumn.jpg" background-size="contain" background-position="bottom"}
