@@ -1,5 +1,5 @@
 ---
-title: "Reproducible research with sensitive and restricted data "
+title: "Reproducible research with sensitive and restricted data"
 author: 
   - "Lars Vilhuber"
 date: 23 April 2026
